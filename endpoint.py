@@ -74,7 +74,7 @@ def api_billing():
         app.logger.error(f"Error DB: {e}")
         return jsonify({"ok": False, "error": str(e)}), 500
     
-# -------------------- Health --------------------
+
 @app.get("/health")
 def health():
     try:
